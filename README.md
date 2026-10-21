@@ -13,10 +13,11 @@ shared UI libraries and geospatial applications.
 ## Shipped product
 
 **[ClearCraft Geoportal](https://geoportal.clearcraft.dev/)** is my free parcel map for Poland,
-available on the web and [the App Store for iPhone](https://apps.apple.com/app/clearcraft-geoportal/id6820518505).
+available on the web, [the App Store for iPhone and iPad](https://apps.apple.com/app/clearcraft-geoportal/id6820518505)
+and [Google Play for Android](https://play.google.com/store/apps/details?id=dev.clearcraft.geoportal).
 It combines parcel and address search, public map layers, measurements and reports.
 I built its Angular interface, OpenLayers integration and Capacitor shell, and took it
-through automated checks, TestFlight and App Store release. Android is in preparation.
+through automated checks, TestFlight, App Store and Google Play release.
 
 [How I built and shipped it](https://clearcraft.dev/work/geoportal/)
 
