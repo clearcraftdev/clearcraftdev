@@ -23,7 +23,7 @@ through automated checks, TestFlight, App Store and Google Play release.
 
 ## OpenLayers in Angular and React
 
-I built a gallery of **250 examples with Angular and React implementations**, adapting
+I built a gallery of **269 examples with Angular and React implementations**, adapting
 OpenLayers examples with source code and framework comparisons. The demos cover drawing,
 projections, raster data and WebGL, including map previews set in Kraków.
 [Explore the map examples](https://clearcraft.dev/examples/).
