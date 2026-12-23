@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1018" viewBox="0 0 800 1018" role="img" aria-labelledby="t" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
-<title id="t">Kamil Furtak, Senior Software Engineer. I build software and automate its delivery. My process: 1 Plan, my MCP connector for GitLab. 2 Build, coding agents in parallel. 3 Review, independent AI review. 4 Test, GitLab CI/CD pipeline. 5 Merge, my own merge queue. 6 Release, web, iOS and Android.</title>
-<rect x="1" y="1" width="798" height="1016" rx="18" fill="#121b2c" stroke="#2f405f" stroke-width="2"/>
-<path d="M1 214H799V999a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18Z" fill="#18233a"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1176" viewBox="0 0 800 1176" role="img" aria-labelledby="t" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">Kamil Furtak, Senior Software Engineer. I build software and automate its delivery. My process: 1 Plan, my MCP connector for GitLab. 2 Build, coding agents in parallel. 3 Review, independent AI review. 4 Test, GitLab CI/CD pipeline. 5 Merge, my own merge queue. 6 Release, web, iOS and Android. 7 Monitor, error tracking in production.</title>
+<rect x="1" y="1" width="798" height="1174" rx="18" fill="#121b2c" stroke="#2f405f" stroke-width="2"/>
+<path d="M1 214H799V1157a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18Z" fill="#18233a"/>
 <text x="30" y="84" fill="#e6e9ef" font-size="60" font-weight="700" letter-spacing="-1.5">Kamil Furtak</text><text x="30" y="130" fill="#a4bdff" font-size="29" font-weight="500">Senior Software Engineer</text><text x="30" y="176" fill="#acb9d0" font-size="27">I build software and automate its delivery.</text>
+<path d="M1 1018H799" stroke="#2f405f" stroke-width="1.5"/>
 <path d="M1 214H799" stroke="#2f405f" stroke-width="1.5"/>
 <path d="M1 482H799" stroke="#2f405f" stroke-width="1.5"/>
 <path d="M1 750H799" stroke="#2f405f" stroke-width="1.5"/>
-<path d="M400 214V1017" stroke="#2f405f" stroke-width="1.5"/>
+<path d="M400 214V1018" stroke="#2f405f" stroke-width="1.5"/>
 <g transform="translate(0,220)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M88 26C128 26 122 70 160 70" stroke="#5a6c92" stroke-width="2" />
   <path d="M88 70C128 70 122 70 160 70" stroke="#5a6c92" stroke-width="2" />
@@ -149,7 +150,7 @@
 <text x="30" y="959" fill="#e6e9ef" font-size="29" font-weight="500">My own</text>
 <text x="30" y="992" fill="#e6e9ef" font-size="29" font-weight="500">merge queue</text>
 <g transform="translate(400,756)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M0 70H236" stroke="#a4bdff" stroke-width="2.5" />
+<path d="M0 70H400" stroke="#a4bdff" stroke-width="2.5" />
   <rect x="56" y="22" width="138" height="96" rx="10" fill="#1b2840" stroke="#5a6c92" stroke-width="1.5" />
   <path d="M56 42h138" stroke="#5a6c92" stroke-width="1.5" />
   <circle cx="69" cy="32" r="2.5" fill="#5a6c92" />
@@ -162,11 +163,37 @@
   <path d="M258 27h14" stroke="#5a6c92" stroke-width="2.5" />
   <circle cx="265" cy="70" r="13" fill="#121b2c" stroke="#83c092" stroke-width="2" />
   <path d="M259.6 70.4l3.8 4.0 7.1 -8.0" stroke="#83c092" stroke-width="2" />
-  <path d="M308 48H334a22 22 0 0 1 0 44H312" stroke="#5a6c92" stroke-width="2" stroke-dasharray="4 6" />
-  <path d="M316 85l-8 7 8 7" stroke="#5a6c92" stroke-width="2" />
+  <path d="M308 24H334a13 13 0 0 1 0 26H312" stroke="#5a6c92" stroke-width="2" stroke-dasharray="4 6" />
+  <path d="M316 43l-8 7 8 7" stroke="#5a6c92" stroke-width="2" />
 </g>
 <text x="430" y="926" fill="#a4bdff" font-size="24" font-weight="600">6 Release</text>
 <text x="430" y="959" fill="#e6e9ef" font-size="29" font-weight="500">Web, iOS</text>
 <text x="430" y="992" fill="#e6e9ef" font-size="29" font-weight="500">and Android</text>
-<rect x="1" y="1" width="798" height="1016" rx="18" fill="none" stroke="#2f405f" stroke-width="2"/>
+<g transform="translate(0,1024)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 70H212" stroke="#a4bdff" stroke-width="2.5" />
+  <rect x="48" y="22" width="112" height="84" rx="10" fill="#1b2840" stroke="#5a6c92" stroke-width="1.5" />
+  <path d="M48 41h112" stroke="#5a6c92" stroke-width="1.5" />
+  <circle cx="60" cy="31.5" r="2.5" fill="#5a6c92" />
+  <circle cx="70" cy="31.5" r="2.5" fill="#5a6c92" />
+  <circle cx="80" cy="31.5" r="2.5" fill="#5a6c92" />
+  <circle cx="104" cy="72" r="13" fill="#121b2c" stroke="#e6a83e" stroke-width="2" />
+  <path d="M104 65.5v7.5M104 78.3v.1" stroke="#e6a83e" stroke-width="2" />
+  <rect x="212" y="16" width="148" height="92" rx="10" fill="#1b2840" stroke="#5a6c92" stroke-width="1.5" />
+  <path d="M213 26a9 9 0 0 1 9-9h128a9 9 0 0 1 9 9v19H213Z" fill="#e6a83e" fill-opacity=".16" />
+  <circle cx="230" cy="31" r="4" fill="#e6a83e" />
+  <path d="M246 31h54" stroke="#acb9d0" stroke-width="5" />
+  <path d="M330 31h14" stroke="#e6a83e" stroke-width="5" />
+  <circle cx="230" cy="62" r="4" fill="#5a6c92" />
+  <path d="M246 62h38" stroke="#5a6c92" stroke-width="5" />
+  <path d="M336 62h8" stroke="#5a6c92" stroke-width="5" />
+  <circle cx="230" cy="90" r="4" fill="#5a6c92" />
+  <path d="M246 90h62" stroke="#5a6c92" stroke-width="5" />
+  <path d="M336 90h8" stroke="#5a6c92" stroke-width="5" />
+  <path d="M286 108V115a10 10 0 0 1-10 10H34" stroke="#a4bdff" stroke-width="2" />
+  <path d="M42 118l-8 7 8 7" stroke="#a4bdff" stroke-width="2" />
+</g>
+<text x="430" y="1076" fill="#a4bdff" font-size="24" font-weight="600">7 Monitor</text>
+<text x="430" y="1109" fill="#e6e9ef" font-size="29" font-weight="500">Error tracking</text>
+<text x="430" y="1142" fill="#e6e9ef" font-size="29" font-weight="500">in production</text>
+<rect x="1" y="1" width="798" height="1174" rx="18" fill="none" stroke="#2f405f" stroke-width="2"/>
 </svg>
