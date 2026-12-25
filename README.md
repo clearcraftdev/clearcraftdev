@@ -13,8 +13,8 @@ requirement to production. [How I work](https://clearcraft.dev/#about)
   map for Poland on the web, [App Store](https://apps.apple.com/pl/app/clearcraft-geoportal/id6820518505)
   and [Google Play](https://play.google.com/store/apps/details?id=dev.clearcraft.geoportal).
   [Case study](https://clearcraft.dev/work/geoportal/)
-- **[Map examples](https://clearcraft.dev/examples/)** show OpenLayers in Angular and React, with
-  source code for both.
+- **[Articles](https://clearcraft.dev/articles/)** show how I solved its hard parts, with pictures and
+  code.
 - **[ngrx-developer](https://github.com/clearcraftdev/ngrx-developer)** is an NgRx skill for AI
   coding agents.
 - **Merged contributions:** [OpenLayers #17664](https://github.com/openlayers/openlayers/pull/17664)
